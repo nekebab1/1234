@@ -1,0 +1,23 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "The title screen from a indev-game called Lushfoil Photography Sim.",
+	"file" : "ingame.mp4",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.3568627450980392 0.43137254901960786 0.4196078431372549"
+			}
+		}
+	},
+	"preview" : "preview.jpg",
+	"tags" : [ "Landscape" ],
+	"title" : "Wavy grass",
+	"type" : "video",
+	"version" : 0
+}
